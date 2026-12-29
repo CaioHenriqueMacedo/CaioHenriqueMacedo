@@ -17,61 +17,61 @@ Transformando regras de negócio, dados e interfaces em produtos digitais rápid
 
 <table>
   <tr>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://cdn.simpleicons.org/claude/D97757" width="44" height="44" alt="Claude"><br>
       <sub>Claude</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://cdn.simpleicons.org/cursor/000000/ffffff" width="44" height="44" alt="Cursor"><br>
       <sub>Cursor</sub>
     </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/openai/10A37F" width="44" height="44" alt="IA / GenAI"><br>
+    <td align="center" width="95">
+      <img src="https://img.shields.io/badge/AI-GenAI-111827?style=for-the-badge" alt="IA / GenAI"><br>
       <sub>IA / GenAI</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"><br>
       <sub>React</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"><br>
       <sub>JavaScript</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python"><br>
       <sub>Python</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://cdn.simpleicons.org/databricks/FF3621" width="44" height="44" alt="Databricks"><br>
       <sub>Databricks</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/appsheet/4285F4" width="44" height="44" alt="AppSheet"><br>
+    <td align="center" width="95">
+      <img src="https://img.shields.io/badge/Google-AppSheet-0F9D58?style=for-the-badge&logo=google&logoColor=white" alt="AppSheet"><br>
       <sub>AppSheet</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"><br>
       <sub>Supabase</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL"><br>
       <sub>SQL</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma"><br>
       <sub>Figma</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5"><br>
       <sub>HTML5</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3"><br>
       <sub>CSS3</sub>
     </td>
-    <td align="center" width="90">
+    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="Git / GitHub"><br>
       <sub>Git / GitHub</sub>
     </td>
