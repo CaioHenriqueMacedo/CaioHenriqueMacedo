@@ -26,7 +26,7 @@ Transformando regras de negócio, dados e interfaces em produtos digitais rápid
       <sub>Cursor</sub>
     </td>
     <td align="center" width="95">
-      <img src="https://img.shields.io/badge/AI-GenAI-111827?style=for-the-badge" alt="IA / GenAI"><br>
+      <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="44" height="44" alt="IA / GenAI"><br>
       <sub>IA / GenAI</sub>
     </td>
     <td align="center" width="95">
@@ -48,8 +48,8 @@ Transformando regras de negócio, dados e interfaces em produtos digitais rápid
   </tr>
   <tr>
     <td align="center" width="95">
-      <img src="https://img.shields.io/badge/Google-AppSheet-0F9D58?style=for-the-badge&logo=google&logoColor=white" alt="AppSheet"><br>
-      <sub>AppSheet</sub>
+      <img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android Studio"><br>
+      <sub>Android Studio</sub>
     </td>
     <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"><br>
