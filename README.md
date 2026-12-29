@@ -19,7 +19,8 @@ Tenho foco na criação de interfaces modernas, responsivas e intuitivas, utiliz
 
 🚀 Tecnologias
 
-HTML • CSS • JavaScript • React  • XAMPP • MySql • Supabase • Bootstrap • Materialize • Git • Figma • Framer • Eclipse • NetBeans • Android Studio • Databricks • Flutter • Cursor • Antigravity  • Codex • Vercel
+HTML • CSS • JavaScript • React  • XAMPP • MySql • Supabase • Bootstrap • Materialize • Git • Figma • Framer • Eclipse • NetBeans • Android Studio • Databricks • Flutter • Cursor • Claude • Antigravity • Codex 
+• Vercel • Appsheet
 
 🎯 Objetivo
 
