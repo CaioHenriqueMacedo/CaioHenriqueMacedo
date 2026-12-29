@@ -18,15 +18,15 @@ Transformando regras de negócio, dados e interfaces em produtos digitais rápid
 <table>
   <tr>
     <td align="center" width="90">
-      <img src="./assets/icons/claude.png" width="48" height="48" alt="Claude"><br>
+      <img src="https://cdn.simpleicons.org/claude/D97757" width="44" height="44" alt="Claude"><br>
       <sub>Claude</sub>
     </td>
     <td align="center" width="90">
-      <img src="./assets/icons/cursor.png" width="48" height="48" alt="Cursor"><br>
+      <img src="https://cdn.simpleicons.org/cursor/000000/ffffff" width="44" height="44" alt="Cursor"><br>
       <sub>Cursor</sub>
     </td>
     <td align="center" width="90">
-      <img src="https://skillicons.dev/icons?i=ai" width="48" height="48" alt="IA / GenAI"><br>
+      <img src="https://cdn.simpleicons.org/openai/10A37F" width="44" height="44" alt="IA / GenAI"><br>
       <sub>IA / GenAI</sub>
     </td>
     <td align="center" width="90">
@@ -42,13 +42,13 @@ Transformando regras de negócio, dados e interfaces em produtos digitais rápid
       <sub>Python</sub>
     </td>
     <td align="center" width="90">
-      <img src="./assets/icons/databricks.png" width="48" height="48" alt="Databricks"><br>
+      <img src="https://cdn.simpleicons.org/databricks/FF3621" width="44" height="44" alt="Databricks"><br>
       <sub>Databricks</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="90">
-      <img src="./assets/icons/appsheet.png" width="48" height="48" alt="AppSheet"><br>
+      <img src="https://cdn.simpleicons.org/appsheet/4285F4" width="44" height="44" alt="AppSheet"><br>
       <sub>AppSheet</sub>
     </td>
     <td align="center" width="90">
