@@ -112,4 +112,4 @@ Meu trabalho fica na interseção entre engenharia front-end, dados e automaçã
 
 - E-mail: caiohenriquemacedo01@gmail.com
 - LinkedIn: [linkedin.com/in/caio-henrique-0a91b0291](https://www.linkedin.com/in/caio-henrique-0a91b0291/)
-- Portfólio: [portfolio.fateclins.edu.br/~1920832311028](https://portfolio.fateclins.edu.br/~1920832311028/)
+- Portfólio: [v0-caiohenrique.vercel.app](https://v0-caiohenrique.vercel.app)
